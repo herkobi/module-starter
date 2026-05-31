@@ -1,0 +1,19 @@
+{
+    "key": "todo",
+    "name": "Todo",
+    "description": "Basit görev yönetimi — Herkobi modül starter örneği.",
+    "version": "1.0.0",
+    "provider": "Herkobi\\Todo\\TodoServiceProvider",
+    "areas": ["panel"],
+
+    "requires": { "php": "^8.4", "laravel": "^13.0", "herkobi": "^1.0" },
+
+    "publish": [
+        { "from": "resources/js/pages/panel", "to": "resources/js/pages/panel/todo" }
+    ],
+
+    "migrate": true,
+    "permissions": "remove",
+    "purge_data": false,
+    "enabled": true
+}

@@ -1,0 +1,23 @@
+{
+    "name": "herkobi/todo",
+    "description": "Herkobi panel için örnek Todo modülü (starter iskeleti).",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Herkobi\\Todo\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Herkobi\\Todo\\TodoServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
